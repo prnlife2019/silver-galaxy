@@ -1,0 +1,11 @@
+{
+  "name": "silver-galaxy",
+  "owner": { "name": "prnlife2019" },
+  "plugins": [
+    {
+      "name": "silver-galaxy",
+      "source": "./",
+      "description": "A dark, realistic silver galaxy theme for Claude Code: fine stars, a soft silver Milky Way with a dust lane, slowly flaring bright stars, and quiet generated sound that stays off until you press the speaker."
+    }
+  ]
+}
